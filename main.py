@@ -6,7 +6,7 @@ app = Flask(__name__)
 def hello():
     """Return a friendly HTTP greeting."""
     print("I am inside hello world")
-    return 'Hello World! Seth'
+    return 'Hello World! Final Test'
 
 @app.route('/echo/<name>')
 def echo(name):
